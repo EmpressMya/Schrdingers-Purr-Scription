@@ -47,8 +47,19 @@ MonoBehaviour:
   book: {fileID: 0}
   text: {fileID: 0}
   pages:
-  - 'Page 1: Instructions: Move left (Left button or A) and right (right button or
-    D).'
-  - 'Page 2: Press E to open/close the book'
-  - 'Page 3: that''s it'
-  - 'Page 4: Adios!'
+  - "\t\t\tINSTRUCTIONS\nPress E to open or close the book. Move left with the Left
+    Arrow or A and right with the Right Arrow or D."
+  - "\t\t\tMATERIALS\nEach material treats a different condition. Check the cat\u2019s
+    medical history before mixing a potion. Some materials can harm certain patients."
+  - "\t\t\tMAGENTA POTION\nFor Internal Wounds. Use magenta to treat injuries inside
+    the cat\u2019s body."
+  - "\t\t\tRED POTION\nFor External Wounds. Use red to treat wounds on the outside
+    of the cat\u2019s body, such as cuts and scratches."
+  - "\t\t\tYELLOW POTION\nFor Infection. Use yellow when the patient\u2019s notes
+    list an infection."
+  - "\t\t\tBLUE POTION\nFor Mental Health. Use blue when the patient\u2019s notes
+    describe a mental health issue."
+  - "\t\t\tGREEN POTION\nFor Disease. Use green when the patient\u2019s notes list
+    a disease."
+  - "\t\t\tSEVERITY SCALE\nFind the condition\u2019s severity in the patient\u2019s
+    notes, then use the scale to see how much of the matching material to add."
