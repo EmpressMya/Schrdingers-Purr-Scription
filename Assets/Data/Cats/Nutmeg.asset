@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Nutmeg
   catSprite: {fileID: 0}
-  ProblemDescription: 'Has a broken color bone. Has a history of getting incredibly
-    sick given uneeded medicine. 4 on the Severity Scale '
+  ProblemDescription: 'Shows signs of internal hemorrhaging. Has a history of getting
+    gravely sick given uneeded medicine. 4 on the Severity Scale '
   problemIcon: {fileID: 0}
   requiredMaterial: 4
   requiredAmount: 4

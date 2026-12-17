@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Daphne
   catSprite: {fileID: 0}
-  ProblemDescription: Has bad foot cramping. Has a history of growing, usually harmless,
-    extra toes given uneeded medicine. 3 on the Severity Scale
+  ProblemDescription: Patient has had a limp with no visible sign of wounds or infections.
+    Will grow, usually harmless, extra toes given the wrong medicine. 3 on the Severity
+    Scale
   problemIcon: {fileID: 0}
   requiredMaterial: 4
   requiredAmount: 3

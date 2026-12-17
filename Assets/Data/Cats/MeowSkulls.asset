@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: MeowSkulls
   catSprite: {fileID: 0}
-  ProblemDescription: Has a stomach ache from eating bad food. Has a history of growing
-    extra limbs if given uneeded medicine. 2 on the Severity Scale
+  ProblemDescription: Has been having abdominal pain since eating rotten food. Will
+    grow extra limbs when given wrong medince. 2 on the Severity Scale
   problemIcon: {fileID: 0}
   requiredMaterial: 4
   requiredAmount: 2

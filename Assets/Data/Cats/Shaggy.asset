@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Shaggy
   catSprite: {fileID: 0}
-  ProblemDescription: Has a bad runny nose. Has a history of getting paranoia if
-    given unneeded medicine. 3 on the Severity Scale
+  ProblemDescription: Reduction in weight from refusing to eat food. Has a history
+    of getting paranoia if given unneeded medicine. 3 on the Severity Scale
   problemIcon: {fileID: 0}
   requiredMaterial: 3
   requiredAmount: 3

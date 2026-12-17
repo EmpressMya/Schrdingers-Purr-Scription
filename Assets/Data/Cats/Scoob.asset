@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Scoob
   catSprite: {fileID: 0}
-  ProblemDescription: 'Has a cough and strep throat. Has had a history of getting
-    a rash when given unneeded medicine. 2 on the Severity Scale. '
+  ProblemDescription: 'Has a hacking cough. Will get a rash when given unneeded medicine.
+    2 on the Severity Scale. '
   problemIcon: {fileID: 0}
   requiredMaterial: 3
   requiredAmount: 2

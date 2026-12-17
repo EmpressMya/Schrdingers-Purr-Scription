@@ -12,6 +12,7 @@ public class DeskManager : MonoBehaviour
 
     [Header("Master Lists")]
     public List<CatDataBase> masterCatPool;
+    public Sprite[] masterCatSprites;
 
     [Header("Scene Slots")]
     public List<CatSlot> activeSlots;
@@ -22,9 +23,11 @@ public class DeskManager : MonoBehaviour
     [Header("Potion Manager")]
     [SerializeField] private PotionManager potionManager;
 
+    [Header("Misc Manager")]
+    [SerializeField] private MiscManager miscManager;
 
+    [Header("Every Other Variable")]
     private int Round;
-
     public TextMeshProUGUI roundText;
     public TextMeshProUGUI livesText;
     public GameObject loseBox;
@@ -44,7 +47,7 @@ public class DeskManager : MonoBehaviour
 
         Debug.Log($"The round starts with {livesRemaining} lives.", this);
 
-        closeNotes();
+        miscManager.CloseAllPanels();
 
         GenerateWorkday();
 
@@ -85,6 +88,8 @@ public class DeskManager : MonoBehaviour
     public void RestartGame()
     {
         livesRemaining = StartingLives;
+        miscManager.CloseAllPanels();
+        miscManager.ActivateCatCol();
 
         if (potionManager == null)
         {
@@ -162,6 +167,8 @@ public class DeskManager : MonoBehaviour
         if (allCatsAreSafe)
         {
             Debug.Log("All cats are safe! You win this round.", this);
+            miscManager.CheckSymbolShow();
+            miscManager.ActivateCatCol();
             DestroyCats();
             GenerateWorkday();
             Round++;
@@ -171,20 +178,24 @@ public class DeskManager : MonoBehaviour
             livesRemaining--;
 
             Debug.Log($"One or more cats are unsafe. Lives remaining: {livesRemaining}");
+            miscManager.XSymbolShow();
 
             DestroyCats();
 
             if (livesRemaining <= 0)
             {
+
                 Debug.Log("Game over. You have no lives remaining.");
 
                 roundText.enabled = false;
                 loseBox.SetActive(true);
-                closeNotes();
+                miscManager.CloseAllPanels();
+                miscManager.DeactivateCatCol();
             }
             else
             {
                 GenerateWorkday();
+                miscManager.ActivateCatCol();
                 Round++;
             }
         }
@@ -266,15 +277,5 @@ public class DeskManager : MonoBehaviour
             default:
                 return 0;
         }
-    }
-
-    public void openNotes()
-    {
-        potionNotes.SetActive(true);
-    }
-
-    public void closeNotes()
-    {
-        potionNotes.SetActive(false);
     }
 }

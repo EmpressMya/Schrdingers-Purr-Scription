@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Q-Tip
   catSprite: {fileID: 0}
-  ProblemDescription: Is missing his ears. Has a history of growing internal organs
-    when given unneeded medicine. 5 on the Severity Scale
+  ProblemDescription: Has had a Traumatic amptuations of the ear. Has a history of
+    growing internal organs when given unneeded medicine. 5 on the Severity Scale
   problemIcon: {fileID: 0}
   requiredMaterial: 0
   requiredAmount: 5

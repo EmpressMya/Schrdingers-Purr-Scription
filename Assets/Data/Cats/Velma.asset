@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Velma
   catSprite: {fileID: 0}
-  ProblemDescription: Has been having insomnia. Has a history of spitting out inside-out
-    organs if given unneeded medicine. 3 on the Severity Scale.
+  ProblemDescription: Is unable to sleep due to insomnia. Has a history of spitting
+    out inside-out organs if given unneeded medicine. 3 on the Severity Scale.
   problemIcon: {fileID: 0}
   requiredMaterial: 2
   requiredAmount: 3
