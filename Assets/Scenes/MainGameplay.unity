@@ -436,6 +436,30 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: ActivateCatCol
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: buttonColActivate
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &358177684
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -537,7 +561,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.754717, g: 0.754717, b: 0.754717, a: 1}
     m_PressedColor: {r: 0.4811321, g: 0.4811321, b: 0.4811321, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -583,6 +607,42 @@ MonoBehaviour:
       - m_Target: {fileID: 1953875152}
         m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
         m_MethodName: CloseAllNotes
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: closeNotes
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: DeactivateCatCol
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: buttonColDeactivate
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -939,17 +999,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 406184111}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -24}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1147380861}
+  m_Father: {fileID: 1021588260}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0.263802, y: 0.43901405}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -815.40894, y: 372.21313}
+  m_SizeDelta: {x: 232.59607, y: 644.42633}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &406184113
 MonoBehaviour:
@@ -976,7 +1036,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.6886792, g: 0.6886792, b: 0.6886792, a: 1}
     m_PressedColor: {r: 0.5471698, g: 0.5471698, b: 0.5471698, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -1010,6 +1070,42 @@ MonoBehaviour:
       - m_Target: {fileID: 1953875152}
         m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
         m_MethodName: showNotes
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: CloseAllNotes
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: DeactivateCatCol
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: buttonColDeactivate
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1257,7 +1353,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 1, g: 0.96998125, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.3962264, g: 0.25607437, b: 0.1476504, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -1898,7 +1994,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.5513231, g: 1, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.14901961, g: 0.39607844, b: 0.17118661, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -2042,7 +2138,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.764151, g: 0.764151, b: 0.764151, a: 1}
     m_PressedColor: {r: 0.4245283, g: 0.4245283, b: 0.4245283, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -3034,7 +3130,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 1, g: 0.5411765, b: 0.9072675, a: 1}
     m_PressedColor: {r: 0.4627451, g: 0.1529412, b: 0.39075187, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -3313,6 +3409,7 @@ RectTransform:
   - {fileID: 678358845}
   - {fileID: 360232657}
   - {fileID: 696951785}
+  - {fileID: 406184112}
   m_Father: {fileID: 1147380861}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.2045223, y: 0}
@@ -3777,7 +3874,6 @@ RectTransform:
   - {fileID: 719740478}
   - {fileID: 193728073}
   - {fileID: 1021588260}
-  - {fileID: 406184112}
   - {fileID: 1874103268}
   - {fileID: 1441951179}
   - {fileID: 16316763}
@@ -4623,7 +4719,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.5411765, g: 0.7977838, b: 1, a: 1}
     m_PressedColor: {r: 0.1529412, g: 0.24605823, b: 0.4627451, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -4870,6 +4966,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: ActivateCatCol
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 402372201}
         m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
         m_MethodName: Play
@@ -4880,6 +4988,18 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: PaperClose
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: buttonColActivate
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1341731007
@@ -6697,6 +6817,12 @@ MonoBehaviour:
   catSlot2: {fileID: 2039212027}
   catSlot3: {fileID: 1315539987}
   sceneName: MenuScene
+  notesButton: {fileID: 406184113}
+  blueButton: {fileID: 1287404519}
+  yellowButton: {fileID: 438195778}
+  greenButton: {fileID: 678358846}
+  magentaButton: {fileID: 951442686}
+  redButton: {fileID: 2042408215}
 --- !u!4 &1953875153
 Transform:
   m_ObjectHideFlags: 0
@@ -7546,7 +7672,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 1, g: 0.5424528, b: 0.5424528, a: 1}
     m_PressedColor: {r: 0.46226418, g: 0.1548149, b: 0.1548149, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -8124,6 +8250,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1953875152}
         m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
         m_MethodName: CloseAllPanels
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: buttonColActivate
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

@@ -1,6 +1,7 @@
 using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MiscManager : MonoBehaviour
 {
@@ -18,6 +19,13 @@ public class MiscManager : MonoBehaviour
     public CatSlot catSlot3;
 
     public string sceneName;
+
+    public Button notesButton;
+    public Button blueButton;
+    public Button yellowButton;
+    public Button greenButton;
+    public Button magentaButton;
+    public Button redButton;
 
     private void Start()
     {
@@ -93,6 +101,26 @@ public class MiscManager : MonoBehaviour
     public void MenuScene()
     {
         SceneManager.LoadScene(sceneName);
+    }
+
+    public void buttonColDeactivate()
+    {
+        notesButton.interactable = false;
+        redButton.interactable = false;
+        yellowButton.interactable = false;
+        blueButton.interactable = false;
+        magentaButton.interactable = false;
+        greenButton.interactable = false;
+    }
+
+    public void buttonColActivate()
+    {
+        notesButton.interactable = true;
+        redButton.interactable = true;
+        yellowButton.interactable = true;
+        blueButton.interactable = true;
+        magentaButton.interactable = true;
+        greenButton.interactable = true;
     }
 
 }

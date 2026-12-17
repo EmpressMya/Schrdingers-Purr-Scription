@@ -168,6 +168,7 @@ public class DeskManager : MonoBehaviour
         {
             Debug.Log("All cats are safe! You win this round.", this);
             miscManager.CheckSymbolShow();
+            miscManager.ActivateCatCol();
             DestroyCats();
             GenerateWorkday();
             Round++;
