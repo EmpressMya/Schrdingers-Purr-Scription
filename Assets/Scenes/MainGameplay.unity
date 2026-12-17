@@ -834,7 +834,6 @@ GameObject:
   - component: {fileID: 395371996}
   - component: {fileID: 395371998}
   - component: {fileID: 395371997}
-  - component: {fileID: 395371999}
   m_Layer: 5
   m_Name: Cat3Panel
   m_TagString: Untagged
@@ -902,26 +901,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 395371995}
   m_CullTransparentMesh: 1
---- !u!114 &395371999
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 395371995}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1db65b1ab0561834db939d3e07b13c42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MeowSound
-  audioManager: {fileID: 402372201}
-  meowSounds:
-  - mancat
-  - mancat2
-  - SadMeow
-  - SmallMeow
-  - mancat3
-  - mancat4
 --- !u!1001 &402372200
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1031,20 +1010,28 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9096997485645326024, guid: eee7db8495ef1c847a746c72dd6c0133, type: 3}
+      propertyPath: sounds.Array.data[1].volume
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9096997485645326024, guid: eee7db8495ef1c847a746c72dd6c0133, type: 3}
+      propertyPath: sounds.Array.data[2].volume
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9096997485645326024, guid: eee7db8495ef1c847a746c72dd6c0133, type: 3}
       propertyPath: sounds.Array.data[13].volume
-      value: 1
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: 9096997485645326024, guid: eee7db8495ef1c847a746c72dd6c0133, type: 3}
       propertyPath: sounds.Array.data[14].volume
-      value: 1
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: 9096997485645326024, guid: eee7db8495ef1c847a746c72dd6c0133, type: 3}
       propertyPath: sounds.Array.data[15].volume
-      value: 1
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: 9096997485645326024, guid: eee7db8495ef1c847a746c72dd6c0133, type: 3}
       propertyPath: sounds.Array.data[16].volume
-      value: 1
+      value: 0.3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1679,7 +1666,6 @@ GameObject:
   - component: {fileID: 523260247}
   - component: {fileID: 523260249}
   - component: {fileID: 523260248}
-  - component: {fileID: 523260250}
   m_Layer: 5
   m_Name: Cat1Panel
   m_TagString: Untagged
@@ -1747,26 +1733,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 523260246}
   m_CullTransparentMesh: 1
---- !u!114 &523260250
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 523260246}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1db65b1ab0561834db939d3e07b13c42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MeowSound
-  audioManager: {fileID: 402372201}
-  meowSounds:
-  - mancat
-  - mancat2
-  - SadMeow
-  - SmallMeow
-  - mancat3
-  - mancat4
 --- !u!1 &536037412
 GameObject:
   m_ObjectHideFlags: 0
@@ -2960,7 +2926,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Quit
+  m_text: 'Main Menu
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3957,7 +3925,6 @@ GameObject:
   - component: {fileID: 1146323152}
   - component: {fileID: 1146323154}
   - component: {fileID: 1146323153}
-  - component: {fileID: 1146323155}
   m_Layer: 5
   m_Name: Cat2Panel
   m_TagString: Untagged
@@ -4025,26 +3992,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1146323151}
   m_CullTransparentMesh: 1
---- !u!114 &1146323155
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1146323151}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1db65b1ab0561834db939d3e07b13c42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MeowSound
-  audioManager: {fileID: 402372201}
-  meowSounds:
-  - mancat
-  - mancat2
-  - SadMeow
-  - SmallMeow
-  - mancat3
-  - mancat4
 --- !u!1 &1147380857
 GameObject:
   m_ObjectHideFlags: 0
@@ -4139,6 +4086,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1924035974}
   - {fileID: 719740478}
   - {fileID: 193728073}
   - {fileID: 1021588260}
@@ -4148,7 +4096,6 @@ RectTransform:
   - {fileID: 1731676474}
   - {fileID: 963947261}
   - {fileID: 1904808063}
-  - {fileID: 1924035974}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -5080,6 +5027,7 @@ GameObject:
   - component: {fileID: 1315539988}
   - component: {fileID: 1315539987}
   - component: {fileID: 1315539989}
+  - component: {fileID: 1315539990}
   m_Layer: 0
   m_Name: CatSlot3
   m_TagString: Untagged
@@ -5140,6 +5088,25 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 7.6111817, y: 9.66869, z: 1}
   m_Center: {x: 1.0705907, y: 2.1028414, z: 0}
+--- !u!114 &1315539990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1315539986}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1db65b1ab0561834db939d3e07b13c42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MeowSound
+  audioManager: {fileID: 402372201}
+  randomMeow: 0
+  meowSounds:
+  - SadMeow
+  - SmallMeow
+  - mancat3
+  - mancat4
 --- !u!1 &1341731004
 GameObject:
   m_ObjectHideFlags: 0
@@ -6874,6 +6841,7 @@ GameObject:
   - component: {fileID: 1904533804}
   - component: {fileID: 1904533803}
   - component: {fileID: 1904533805}
+  - component: {fileID: 1904533806}
   m_Layer: 0
   m_Name: CatSlot1
   m_TagString: Untagged
@@ -6934,6 +6902,25 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 7.995675, y: 9.239759, z: 1}
   m_Center: {x: -0.08283758, y: 1.8883764, z: 0}
+--- !u!114 &1904533806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1904533802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1db65b1ab0561834db939d3e07b13c42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MeowSound
+  audioManager: {fileID: 402372201}
+  randomMeow: 0
+  meowSounds:
+  - SadMeow
+  - SmallMeow
+  - mancat3
+  - mancat4
 --- !u!1 &1904808062
 GameObject:
   m_ObjectHideFlags: 0
@@ -7057,7 +7044,6 @@ GameObject:
   - component: {fileID: 1924035978}
   - component: {fileID: 1924035977}
   - component: {fileID: 1924035976}
-  - component: {fileID: 1924035975}
   m_Layer: 5
   m_Name: Quit Game
   m_TagString: Untagged
@@ -7080,23 +7066,11 @@ RectTransform:
   - {fileID: 849929000}
   m_Father: {fileID: 1147380861}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.43955728, y: 0.8857917}
-  m_AnchorMax: {x: 0.54944277, y: 0.94207007}
+  m_AnchorMin: {x: 0.43955728, y: 0.924793}
+  m_AnchorMax: {x: 0.5494369, y: 0.9779551}
   m_AnchoredPosition: {x: 1, y: 0}
   m_SizeDelta: {x: 0, y: -1}
   m_Pivot: {x: 0.5, y: 1}
---- !u!114 &1924035975
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1924035973}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e8a806fa03d1d1e4cb82b0f917736364, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InGameQuit
 --- !u!114 &1924035976
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7141,9 +7115,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1924035975}
-        m_TargetAssemblyTypeName: InGameQuit, Assembly-CSharp
-        m_MethodName: QuitGame
+      - m_Target: {fileID: 1953875152}
+        m_TargetAssemblyTypeName: MiscManager, Assembly-CSharp
+        m_MethodName: MenuScene
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -7964,6 +7938,7 @@ GameObject:
   - component: {fileID: 2039212026}
   - component: {fileID: 2039212027}
   - component: {fileID: 2039212028}
+  - component: {fileID: 2039212029}
   m_Layer: 0
   m_Name: CatSlot2
   m_TagString: Untagged
@@ -8024,6 +7999,25 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 7.957206, y: 9.550645, z: 1}
   m_Center: {x: 0.5515518, y: 2.043819, z: 0}
+--- !u!114 &2039212029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2039212025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1db65b1ab0561834db939d3e07b13c42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MeowSound
+  audioManager: {fileID: 402372201}
+  randomMeow: 0
+  meowSounds:
+  - SadMeow
+  - SmallMeow
+  - mancat3
+  - mancat4
 --- !u!1 &2042408213
 GameObject:
   m_ObjectHideFlags: 0
