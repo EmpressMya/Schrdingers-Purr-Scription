@@ -46,15 +46,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CatCompononet
   catinfo:
-    catName: Chester
+    catName: Velma
     catSprite: {fileID: 0}
   probleminfo:
-    ProblemDescription: 'Has given signs of hearing auditory hallucinations. If given
-      the wrong medince, will grow warts. 4 on the Severity Scale '
+    ProblemDescription: Is unable to sleep due to insomnia. Has a history of spitting
+      out inside-out organs if given unneeded medicine. 3 on the Severity Scale.
     problemIcon: {fileID: 0}
     requiredMaterial: 2
-    requiredAmount: 4
-    deathMaterial: 1
+    requiredAmount: 3
+    deathMaterial: 4
     deathAmount: 5
     tolerance: 2
 --- !u!212 &8088139378099469106
@@ -106,7 +106,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 2431843633963688315, guid: 01832907a65238548a78eb4e74f0493b, type: 3}
+  m_Sprite: {fileID: -6602810111827019907, guid: 80bb80fa75171ee439906bf5efb07b42, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

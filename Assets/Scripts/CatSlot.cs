@@ -54,8 +54,10 @@ public class CatSlot : MonoBehaviour
         catNameText.text = cat.catName;
 
         GameObject instantiatedCat = Instantiate(CatObject, transform);
+        GetComponent<MeowSound>().SetRandomMeow();
 
         deskManager.activeCats.Add(instantiatedCat);
+
     }
 
     public void openNotes()
@@ -72,6 +74,7 @@ public class CatSlot : MonoBehaviour
 
     private void OnMouseDown()
     {
+        GetComponent<MeowSound>().PlayMeow();
         openNotes();
     }
 

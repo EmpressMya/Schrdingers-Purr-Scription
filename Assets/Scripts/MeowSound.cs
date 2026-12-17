@@ -3,26 +3,24 @@ using UnityEngine;
 public class MeowSound : MonoBehaviour
 {
     public AudioManager audioManager;
+    public int randomMeow;
 
     public string[] meowSounds =
     {
-        "mancat",
-        "mancat2",
         "SadMeow",
         "SmallMeow",
         "mancat3",
         "mancat4"
     };
 
-    private void OnEnable()
+    public void SetRandomMeow()
     {
-        int randomMeow = Random.Range(0, meowSounds.Length);
+        randomMeow = Random.Range(0, meowSounds.Length);
+    }
+
+    public void PlayMeow()
+    {
         audioManager.Play(meowSounds[randomMeow]);
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
 }
