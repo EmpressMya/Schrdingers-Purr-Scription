@@ -9,6 +9,7 @@ public enum PotionColor
     Green,
     Magenta
 }
+
 [CreateAssetMenu(fileName = "CatDataBase", menuName = "Scriptable Objects/CatDataBase")]
 
 [System.Serializable]

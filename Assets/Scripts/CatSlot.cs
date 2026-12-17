@@ -46,6 +46,10 @@ public class CatSlot : MonoBehaviour
 
         catComponent.probleminfo.tolerance = cat.tolerance;
 
+        int randomIndex = Random.Range(0, deskManager.masterCatSprites.Length);
+        Sprite randomCatSprite = deskManager.masterCatSprites[randomIndex];
+        catComponent.GetComponent<SpriteRenderer>().sprite = randomCatSprite;
+
         catProblemText.text = cat.ProblemDescription;
         catNameText.text = cat.catName;
 
@@ -56,17 +60,29 @@ public class CatSlot : MonoBehaviour
 
     public void openNotes()
     {
+        deactivateCol();
         catNotes.SetActive(true);
     }
 
     public void closeNotes()
     {
+        activateCol();
         catNotes.SetActive(false);
     }
 
     private void OnMouseDown()
     {
         openNotes();
+    }
+
+    public void deactivateCol()
+    {
+        GetComponent<BoxCollider>().enabled = false;
+    }
+
+    public void activateCol()
+    {
+        GetComponent<BoxCollider>().enabled = true;
     }
 
 }

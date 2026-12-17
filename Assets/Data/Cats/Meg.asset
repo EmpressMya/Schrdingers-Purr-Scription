@@ -10,15 +10,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 67944f60ed6f0334789436f9cb26ba59, type: 3}
-  m_Name: Tigerwood
+  m_Name: Meg
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
-  catName: Tigerwood
+  catName: Meg
   catSprite: {fileID: 0}
-  ProblemDescription: 'Has been having memory issues. Goes bed ridden for multiple
-    if given unneded medicine. 3 on the Severity Scale. '
+  ProblemDescription: Tonsils are visibly inflammed. Has been known to gain a hacking
+    cough when given the wrong medicne. 2 on the severity Scale
   problemIcon: {fileID: 0}
-  requiredMaterial: 2
-  requiredAmount: 3
+  requiredMaterial: 1
+  requiredAmount: 2
   deathMaterial: 3
   deathAmount: 5
   tolerance: 2

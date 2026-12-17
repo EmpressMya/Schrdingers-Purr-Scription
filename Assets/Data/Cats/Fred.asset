@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Fred
   catSprite: {fileID: 0}
-  ProblemDescription: Hurt both of his legs falling off a tall building. Has a history
-    of hysteria when given large amounts of uneeded medicine. 4 on the Severity Scale.
+  ProblemDescription: Deep lacerations from jumping out a window. Has a history of
+    hysteria when given large amounts of uneeded medicine. 4 on the Severity Scale.
   problemIcon: {fileID: 0}
   requiredMaterial: 0
   requiredAmount: 4

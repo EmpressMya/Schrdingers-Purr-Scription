@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Samuel
   catSprite: {fileID: 0}
-  ProblemDescription: Has internal bleeding in their liver. Has a history of hearing
-    voices when given to much unneeded medicine. 3 on the Severity Scale.
+  ProblemDescription: Show signs of hemmorrhaging in the liver. Will starting hearing
+    auditory hallucinations when given the wrong medicine. 3 on the Severity Scale.
   problemIcon: {fileID: 0}
   requiredMaterial: 4
   requiredAmount: 3

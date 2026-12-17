@@ -10,15 +10,16 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 67944f60ed6f0334789436f9cb26ba59, type: 3}
-  m_Name: Jaxxie
+  m_Name: Inky
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
-  catName: Jaxxie
+  catName: Inky
   catSprite: {fileID: 0}
-  ProblemDescription: Has an ear infection. Has a history of turning inside out when
-    given unneeded medicine.  2 on the Severity Scale.
+  ProblemDescription: 'Repeatably forgetting a multitude of things, like thier owners
+    face, where they live, ect. Becomes lethargic when giving unneeded medicine. 
+    3 on the Severity Scale. '
   problemIcon: {fileID: 0}
-  requiredMaterial: 1
-  requiredAmount: 2
-  deathMaterial: 4
-  deathAmount: 4
+  requiredMaterial: 2
+  requiredAmount: 3
+  deathMaterial: 3
+  deathAmount: 5
   tolerance: 2

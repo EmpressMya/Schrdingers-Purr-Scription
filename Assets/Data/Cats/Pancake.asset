@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
   catName: Pancake
   catSprite: {fileID: 0}
-  ProblemDescription: Has a been growing mold after being infected by spores. Has
-    a history of growing more eyes than needed when gvien unnessacary medicine. 5
-    on the Severity Scale.
+  ProblemDescription: Has had fungal growth after contacts with infectious spores.
+    Has a history of growing more eyes than needed when gvien unnessacary medicine.
+    5 on the Severity Scale.
   problemIcon: {fileID: 0}
   requiredMaterial: 3
   requiredAmount: 5

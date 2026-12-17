@@ -10,15 +10,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 67944f60ed6f0334789436f9cb26ba59, type: 3}
-  m_Name: Penelope
+  m_Name: Chester
   m_EditorClassIdentifier: Assembly-CSharp::CatDataBase
-  catName: Penelope
+  catName: Chester
   catSprite: {fileID: 0}
-  ProblemDescription: Has been growing popping pimples on her face. Has a history
-    of growing more tails when given unneeded medicine. 4 on the Severity Scale.
+  ProblemDescription: 'Has given signs of hearing auditory hallucinations. If given
+    the wrong medince, will grow warts. 4 on the Severity Scale '
   problemIcon: {fileID: 0}
-  requiredMaterial: 1
+  requiredMaterial: 2
   requiredAmount: 4
-  deathMaterial: 0
+  deathMaterial: 1
   deathAmount: 5
   tolerance: 2
