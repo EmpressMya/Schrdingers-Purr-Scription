@@ -1,4 +1,4 @@
-using UnityEditor.Animations;
+using UnityEngine.Animations;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;

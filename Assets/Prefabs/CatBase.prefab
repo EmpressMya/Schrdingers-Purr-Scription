@@ -46,16 +46,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CatCompononet
   catinfo:
-    catName: Pancake
+    catName: Shaggy
     catSprite: {fileID: 0}
   probleminfo:
-    ProblemDescription: Has had fungal growth after contacts with infectious spores.
-      Has a history of growing more eyes than needed when gvien unnessacary medicine.
-      5 on the Severity Scale.
+    ProblemDescription: Reduction in weight from refusing to eat food. Has a history
+      of getting paranoia if given unneeded medicine. 3 on the Severity Scale
     problemIcon: {fileID: 0}
     requiredMaterial: 3
-    requiredAmount: 5
-    deathMaterial: 0
+    requiredAmount: 3
+    deathMaterial: 2
     deathAmount: 5
     tolerance: 2
 --- !u!212 &8088139378099469106
@@ -107,7 +106,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1504987830753744633, guid: db545ea6e64fae84993dc9a213815367, type: 3}
+  m_Sprite: {fileID: 4643141583821273657, guid: d7b52a92acf340d4daf7d79941f3c80a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
