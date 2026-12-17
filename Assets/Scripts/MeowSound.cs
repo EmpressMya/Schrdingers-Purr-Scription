@@ -2,16 +2,24 @@ using UnityEngine;
 
 public class MeowSound : MonoBehaviour
 {
-    public AudioSource audioSource;
-    public AudioClip mancat;
+    public AudioManager audioManager;
 
-    void Update()
+    public string[] meowSounds =
     {
-        if (Input.GetKeyDown(KeyCode.Space))
-        {
-            audioSource.PlayOneShot(mancat);
-        }
+        "mancat",
+        "mancat2",
+        "SadMeow",
+        "SmallMeow",
+        "mancat3",
+        "mancat4"
+    };
+
+    private void OnEnable()
+    {
+        int randomMeow = Random.Range(0, meowSounds.Length);
+        audioManager.Play(meowSounds[randomMeow]);
     }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

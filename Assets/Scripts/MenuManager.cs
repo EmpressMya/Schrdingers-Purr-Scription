@@ -65,6 +65,7 @@ public class MenuManager : MonoBehaviour
         {
             Debug.Log("Quitting Game!");
             Application.Quit();
+            yield break;
         }
         else
         {
